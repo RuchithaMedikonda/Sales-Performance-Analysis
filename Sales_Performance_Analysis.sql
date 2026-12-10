@@ -1,11 +1,10 @@
-/*
+
 CREATE DATABASE IF NOT EXISTS sales_performance;
 
 USE sales_performance;
 
 SELECT DATABASE();
-*/
-/*
+---
 CREATE TABLE IF NOT EXISTS sales (
     Order_ID VARCHAR(20) PRIMARY KEY,
     Order_Date DATE,
@@ -24,18 +23,18 @@ CREATE TABLE IF NOT EXISTS sales (
     Profit DECIMAL(14,2),
     Payment_Method VARCHAR(30)
 );
-*/
-/*
+---
 USE sales_performance;
 
 SHOW TABLES;
 
-DESCRIBE sales;/*
+DESCRIBE sales;
+---
 SELECT * FROM sales_performance.sales;
 USE sales_performance;
 
 SELECT COUNT(*) FROM sales;
-*/
+---
 
 SELECT
     SUM(Revenue) AS Total_Revenue,
