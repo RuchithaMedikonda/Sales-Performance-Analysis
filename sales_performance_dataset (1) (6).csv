@@ -1,0 +1,501 @@
+Order_ID,Order_Date,Customer_ID,Customer_Segment,Region,City,Sales_Channel,Product,Category,Quantity,Unit_Price,Discount,Revenue,Cost,Profit,Payment_Method
+ORD0001,2025-04-25,CUST014,Small Business,North,Jaipur,Distributor,Laptop,Electronics,5,55000,0.05,261250.0,161610.69,99639.31,UPI
+ORD0002,2025-02-17,CUST065,Small Business,Central,Bhopal,Distributor,Pen Set,Stationery,1,150,0.0,150.0,91.35,58.65,Credit Card
+ORD0003,2025-10-29,CUST112,Consumer,Central,Bhopal,Distributor,Pen Set,Stationery,4,150,0.15,510.0,375.07,134.93,Net Banking
+ORD0004,2025-06-22,CUST049,Consumer,East,Bhubaneswar,Retail,Desk,Furniture,3,9000,0.05,25650.0,15595.11,10054.89,Cash
+ORD0005,2025-03-05,CUST049,Consumer,East,Guwahati,Retail,Laptop,Electronics,8,55000,0.2,352000.0,357606.15,-5606.15,Cash
+ORD0006,2025-01-24,CUST099,Corporate,East,Kolkata,Online,Monitor,Electronics,4,12000,0.0,48000.0,34969.97,13030.03,UPI
+ORD0007,2025-03-25,CUST027,Small Business,West,Pune,Distributor,Desk,Furniture,8,9000,0.1,64800.0,46796.32,18003.68,UPI
+ORD0008,2025-08-25,CUST119,Small Business,Central,Nagpur,Distributor,Headphones,Electronics,4,1800,0.05,6840.0,4697.66,2142.34,Credit Card
+ORD0009,2025-06-11,CUST009,Consumer,East,Guwahati,Distributor,Laptop,Electronics,4,55000,0.0,220000.0,144829.19,75170.81,Debit Card
+ORD0010,2025-03-15,CUST032,Small Business,South,Bengaluru,Distributor,Backpack,Accessories,7,1200,0.15,7140.0,5220.75,1919.25,Debit Card
+ORD0011,2025-04-23,CUST018,Small Business,Central,Indore,Online,Pen Set,Stationery,7,150,0.1,945.0,860.24,84.76,UPI
+ORD0012,2025-11-02,CUST049,Small Business,North,Chandigarh,Distributor,Headphones,Electronics,3,1800,0.15,4590.0,3062.62,1527.38,Debit Card
+ORD0013,2025-05-17,CUST044,Consumer,Central,Indore,Retail,Laptop,Electronics,2,55000,0.2,88000.0,83327.38,4672.62,Credit Card
+ORD0014,2025-04-02,CUST014,Small Business,West,Pune,Distributor,Laptop,Electronics,5,55000,0.2,220000.0,188945.36,31054.64,Cash
+ORD0015,2025-03-24,CUST100,Small Business,Central,Bhopal,Distributor,Office Chair,Furniture,3,6500,0.1,17550.0,13564.83,3985.17,Debit Card
+ORD0016,2025-06-07,CUST031,Small Business,West,Mumbai,Online,Laptop,Electronics,2,55000,0.1,99000.0,67611.73,31388.27,Net Banking
+ORD0017,2025-12-04,CUST071,Consumer,North,Chandigarh,Distributor,Water Bottle,Accessories,3,450,0.05,1282.5,915.74,366.76,Cash
+ORD0018,2025-07-24,CUST084,Corporate,West,Pune,Distributor,Office Chair,Furniture,4,6500,0.1,23400.0,21285.95,2114.05,Net Banking
+ORD0019,2025-06-23,CUST071,Consumer,North,Jaipur,Online,Office Chair,Furniture,4,6500,0.0,26000.0,14447.66,11552.34,UPI
+ORD0020,2025-01-17,CUST010,Small Business,North,Delhi,Retail,Laptop,Electronics,4,55000,0.0,220000.0,172062.34,47937.66,Net Banking
+ORD0021,2025-10-23,CUST101,Corporate,South,Chennai,Online,Water Bottle,Accessories,3,450,0.2,1080.0,914.79,165.21,UPI
+ORD0022,2025-07-30,CUST094,Consumer,North,Jaipur,Distributor,Pen Set,Stationery,6,150,0.15,765.0,608.49,156.51,UPI
+ORD0023,2025-05-08,CUST069,Corporate,North,Delhi,Retail,Pen Set,Stationery,6,150,0.0,900.0,541.56,358.44,Credit Card
+ORD0024,2025-08-15,CUST110,Small Business,East,Kolkata,Online,Backpack,Accessories,4,1200,0.0,4800.0,3687.2,1112.8,Cash
+ORD0025,2025-07-28,CUST028,Corporate,North,Delhi,Online,Smartphone,Electronics,4,22000,0.05,83600.0,59938.83,23661.17,Net Banking
+ORD0026,2025-05-27,CUST094,Small Business,North,Jaipur,Distributor,Pen Set,Stationery,5,150,0.15,637.5,498.16,139.34,Net Banking
+ORD0027,2025-01-30,CUST070,Consumer,South,Bengaluru,Retail,Office Chair,Furniture,5,6500,0.05,30875.0,22957.31,7917.69,UPI
+ORD0028,2025-09-29,CUST066,Consumer,North,Delhi,Online,Monitor,Electronics,8,12000,0.2,76800.0,56880.66,19919.34,Cash
+ORD0029,2025-10-19,CUST077,Consumer,North,Jaipur,Online,Office Chair,Furniture,7,6500,0.0,45500.0,28049.76,17450.24,Net Banking
+ORD0030,2025-04-15,CUST041,Consumer,Central,Indore,Retail,Monitor,Electronics,6,12000,0.1,64800.0,52619.47,12180.53,Credit Card
+ORD0031,2025-01-05,CUST073,Consumer,East,Kolkata,Distributor,Backpack,Accessories,6,1200,0.0,7200.0,4850.91,2349.09,Credit Card
+ORD0032,2025-02-05,CUST048,Corporate,Central,Bhopal,Retail,Desk,Furniture,3,9000,0.1,24300.0,21259.88,3040.12,Cash
+ORD0033,2025-06-03,CUST014,Consumer,East,Bhubaneswar,Online,Monitor,Electronics,1,12000,0.2,9600.0,9618.89,-18.89,UPI
+ORD0034,2025-11-06,CUST044,Consumer,Central,Nagpur,Distributor,Headphones,Electronics,5,1800,0.1,8100.0,5461.83,2638.17,Debit Card
+ORD0035,2025-02-17,CUST107,Corporate,Central,Bhopal,Online,Backpack,Accessories,5,1200,0.0,6000.0,4327.54,1672.46,Debit Card
+ORD0036,2025-10-10,CUST072,Consumer,South,Hyderabad,Online,Desk,Furniture,3,9000,0.15,22950.0,19994.32,2955.68,Credit Card
+ORD0037,2025-10-10,CUST017,Consumer,Central,Indore,Retail,Laptop,Electronics,6,55000,0.2,264000.0,194695.16,69304.84,UPI
+ORD0038,2025-07-01,CUST114,Corporate,East,Guwahati,Distributor,Office Chair,Furniture,4,6500,0.0,26000.0,19776.42,6223.58,Credit Card
+ORD0039,2025-01-13,CUST119,Corporate,South,Chennai,Distributor,Headphones,Electronics,3,1800,0.15,4590.0,3231.51,1358.49,Credit Card
+ORD0040,2025-01-20,CUST029,Consumer,East,Bhubaneswar,Retail,Headphones,Electronics,2,1800,0.15,3060.0,2814.55,245.45,Debit Card
+ORD0041,2025-07-24,CUST111,Consumer,South,Chennai,Retail,Office Chair,Furniture,1,6500,0.05,6175.0,4151.1,2023.9,Cash
+ORD0042,2025-03-01,CUST034,Consumer,West,Ahmedabad,Retail,Water Bottle,Accessories,6,450,0.0,2700.0,2124.36,575.64,UPI
+ORD0043,2025-06-10,CUST066,Consumer,North,Chandigarh,Distributor,Monitor,Electronics,7,12000,0.1,75600.0,56097.41,19502.59,Credit Card
+ORD0044,2025-09-24,CUST069,Small Business,East,Guwahati,Distributor,Laptop,Electronics,7,55000,0.0,385000.0,307963.54,77036.46,Credit Card
+ORD0045,2025-11-16,CUST109,Consumer,East,Guwahati,Retail,Pen Set,Stationery,2,150,0.1,270.0,190.43,79.57,Cash
+ORD0046,2025-12-23,CUST017,Consumer,East,Bhubaneswar,Distributor,Pen Set,Stationery,6,150,0.15,765.0,566.84,198.16,Net Banking
+ORD0047,2025-10-08,CUST039,Corporate,South,Hyderabad,Retail,Monitor,Electronics,5,12000,0.15,51000.0,46506.35,4493.65,Cash
+ORD0048,2025-08-15,CUST066,Corporate,Central,Nagpur,Online,Notebook,Stationery,8,80,0.15,544.0,468.75,75.25,UPI
+ORD0049,2025-05-01,CUST029,Consumer,East,Kolkata,Online,Water Bottle,Accessories,6,450,0.0,2700.0,1975.47,724.53,UPI
+ORD0050,2025-08-01,CUST074,Consumer,South,Bengaluru,Distributor,Backpack,Accessories,2,1200,0.15,2040.0,1894.22,145.78,Net Banking
+ORD0051,2025-12-02,CUST115,Consumer,West,Pune,Online,Pen Set,Stationery,4,150,0.05,570.0,441.39,128.61,Credit Card
+ORD0052,2025-05-08,CUST016,Corporate,Central,Bhopal,Retail,Backpack,Accessories,1,1200,0.2,960.0,957.26,2.74,Cash
+ORD0053,2025-11-10,CUST115,Small Business,Central,Indore,Distributor,Monitor,Electronics,6,12000,0.15,61200.0,55443.73,5756.27,Net Banking
+ORD0054,2025-05-07,CUST036,Small Business,South,Chennai,Distributor,Backpack,Accessories,8,1200,0.1,8640.0,7456.92,1183.08,Credit Card
+ORD0055,2025-05-01,CUST041,Small Business,East,Kolkata,Online,Backpack,Accessories,2,1200,0.1,2160.0,1496.07,663.93,Credit Card
+ORD0056,2025-02-02,CUST043,Small Business,South,Chennai,Retail,Pen Set,Stationery,3,150,0.05,427.5,297.91,129.59,UPI
+ORD0057,2025-12-23,CUST113,Small Business,South,Chennai,Retail,Pen Set,Stationery,7,150,0.2,840.0,583.04,256.96,UPI
+ORD0058,2025-10-03,CUST070,Small Business,East,Kolkata,Retail,Desk,Furniture,7,9000,0.15,53550.0,47365.24,6184.76,Credit Card
+ORD0059,2025-07-19,CUST087,Corporate,East,Guwahati,Online,Pen Set,Stationery,8,150,0.0,1200.0,768.91,431.09,Net Banking
+ORD0060,2025-10-31,CUST004,Consumer,South,Bengaluru,Retail,Monitor,Electronics,1,12000,0.15,10200.0,8428.63,1771.37,Credit Card
+ORD0061,2025-07-14,CUST059,Corporate,West,Pune,Retail,Headphones,Electronics,1,1800,0.1,1620.0,1149.09,470.91,Debit Card
+ORD0062,2025-01-10,CUST007,Corporate,West,Mumbai,Distributor,Desk,Furniture,2,9000,0.15,15300.0,13540.26,1759.74,UPI
+ORD0063,2025-01-11,CUST031,Consumer,North,Chandigarh,Distributor,Laptop,Electronics,4,55000,0.05,209000.0,157907.34,51092.66,UPI
+ORD0064,2025-07-08,CUST078,Small Business,Central,Nagpur,Online,Office Chair,Furniture,8,6500,0.1,46800.0,30955.76,15844.24,Credit Card
+ORD0065,2025-10-22,CUST049,Corporate,East,Guwahati,Online,Smartphone,Electronics,1,22000,0.1,19800.0,16123.44,3676.56,UPI
+ORD0066,2025-12-17,CUST016,Small Business,Central,Bhopal,Retail,Office Chair,Furniture,2,6500,0.1,11700.0,9257.44,2442.56,Cash
+ORD0067,2025-11-28,CUST109,Corporate,West,Pune,Online,Notebook,Stationery,2,80,0.2,128.0,102.74,25.26,Net Banking
+ORD0068,2025-04-01,CUST084,Corporate,East,Guwahati,Distributor,Backpack,Accessories,3,1200,0.15,3060.0,2693.25,366.75,Net Banking
+ORD0069,2025-05-06,CUST012,Corporate,West,Pune,Online,Pen Set,Stationery,5,150,0.1,675.0,580.72,94.28,Net Banking
+ORD0070,2025-01-15,CUST042,Consumer,Central,Indore,Online,Monitor,Electronics,7,12000,0.1,75600.0,57410.87,18189.13,Debit Card
+ORD0071,2025-12-26,CUST072,Consumer,East,Guwahati,Online,Notebook,Stationery,5,80,0.2,320.0,315.05,4.95,UPI
+ORD0072,2025-05-04,CUST083,Small Business,South,Chennai,Retail,Pen Set,Stationery,8,150,0.2,960.0,883.76,76.24,UPI
+ORD0073,2025-12-21,CUST085,Small Business,North,Chandigarh,Retail,Desk,Furniture,4,9000,0.15,30600.0,22164.93,8435.07,Cash
+ORD0074,2025-06-19,CUST059,Corporate,Central,Indore,Retail,Notebook,Stationery,7,80,0.2,448.0,361.19,86.81,Credit Card
+ORD0075,2025-10-02,CUST089,Consumer,North,Delhi,Online,Office Chair,Furniture,6,6500,0.0,39000.0,31462.74,7537.26,Net Banking
+ORD0076,2025-04-10,CUST047,Consumer,East,Bhubaneswar,Online,Monitor,Electronics,5,12000,0.0,60000.0,37799.19,22200.81,Cash
+ORD0077,2025-10-11,CUST017,Small Business,South,Chennai,Online,Desk,Furniture,1,9000,0.0,9000.0,5659.89,3340.11,UPI
+ORD0078,2025-08-14,CUST007,Corporate,Central,Indore,Online,Desk,Furniture,8,9000,0.15,61200.0,46223.32,14976.68,UPI
+ORD0079,2025-11-19,CUST020,Consumer,West,Ahmedabad,Retail,Backpack,Accessories,2,1200,0.2,1920.0,1764.82,155.18,UPI
+ORD0080,2025-11-02,CUST029,Small Business,South,Chennai,Retail,Smartphone,Electronics,7,22000,0.2,123200.0,117579.0,5621.0,Net Banking
+ORD0081,2025-10-19,CUST079,Small Business,East,Kolkata,Online,Monitor,Electronics,7,12000,0.1,75600.0,60284.9,15315.1,Credit Card
+ORD0082,2025-03-30,CUST021,Consumer,East,Bhubaneswar,Retail,Smartphone,Electronics,3,22000,0.05,62700.0,46136.5,16563.5,Cash
+ORD0083,2025-05-28,CUST090,Corporate,West,Mumbai,Distributor,Desk,Furniture,1,9000,0.05,8550.0,6667.9,1882.1,Credit Card
+ORD0084,2025-02-28,CUST083,Consumer,East,Bhubaneswar,Online,Monitor,Electronics,4,12000,0.15,40800.0,33457.53,7342.47,UPI
+ORD0085,2025-10-19,CUST057,Consumer,North,Chandigarh,Distributor,Headphones,Electronics,5,1800,0.2,7200.0,7188.5,11.5,Debit Card
+ORD0086,2025-02-11,CUST114,Corporate,West,Ahmedabad,Retail,Desk,Furniture,8,9000,0.15,61200.0,51225.83,9974.17,Cash
+ORD0087,2025-12-12,CUST074,Small Business,East,Kolkata,Distributor,Laptop,Electronics,2,55000,0.05,104500.0,85327.97,19172.03,Debit Card
+ORD0088,2025-09-23,CUST118,Corporate,Central,Bhopal,Distributor,Laptop,Electronics,3,55000,0.15,140250.0,119774.75,20475.25,Net Banking
+ORD0089,2025-07-29,CUST086,Consumer,West,Mumbai,Retail,Smartphone,Electronics,8,22000,0.1,158400.0,112638.81,45761.19,Net Banking
+ORD0090,2025-01-19,CUST041,Corporate,West,Pune,Online,Desk,Furniture,7,9000,0.2,50400.0,42386.59,8013.41,Net Banking
+ORD0091,2025-01-28,CUST047,Small Business,Central,Indore,Distributor,Laptop,Electronics,8,55000,0.15,374000.0,264284.81,109715.19,Net Banking
+ORD0092,2025-03-09,CUST057,Small Business,North,Chandigarh,Online,Office Chair,Furniture,5,6500,0.2,26000.0,26015.33,-15.33,UPI
+ORD0093,2025-10-10,CUST053,Consumer,Central,Bhopal,Online,Office Chair,Furniture,3,6500,0.1,17550.0,10797.0,6753.0,Net Banking
+ORD0094,2025-09-18,CUST054,Corporate,North,Chandigarh,Online,Headphones,Electronics,8,1800,0.1,12960.0,10662.64,2297.36,Net Banking
+ORD0095,2025-11-03,CUST113,Consumer,Central,Bhopal,Retail,Headphones,Electronics,7,1800,0.05,11970.0,8659.04,3310.96,Net Banking
+ORD0096,2025-05-25,CUST108,Small Business,East,Guwahati,Distributor,Water Bottle,Accessories,5,450,0.0,2250.0,1678.58,571.42,Net Banking
+ORD0097,2025-06-20,CUST070,Corporate,South,Chennai,Retail,Backpack,Accessories,8,1200,0.1,8640.0,6710.57,1929.43,Credit Card
+ORD0098,2025-07-30,CUST096,Corporate,South,Bengaluru,Retail,Monitor,Electronics,7,12000,0.05,79800.0,47189.92,32610.08,Net Banking
+ORD0099,2025-09-15,CUST043,Consumer,South,Chennai,Online,Backpack,Accessories,1,1200,0.05,1140.0,972.77,167.23,Cash
+ORD0100,2025-12-02,CUST010,Corporate,West,Pune,Retail,Laptop,Electronics,3,55000,0.15,140250.0,133961.58,6288.42,Cash
+ORD0101,2025-07-14,CUST081,Small Business,West,Pune,Distributor,Smartphone,Electronics,6,22000,0.2,105600.0,106605.54,-1005.54,UPI
+ORD0102,2025-04-27,CUST056,Consumer,Central,Nagpur,Distributor,Smartphone,Electronics,4,22000,0.1,79200.0,66143.17,13056.83,UPI
+ORD0103,2025-01-24,CUST008,Corporate,West,Pune,Retail,Headphones,Electronics,5,1800,0.0,9000.0,5738.23,3261.77,Net Banking
+ORD0104,2025-12-16,CUST022,Consumer,South,Hyderabad,Distributor,Office Chair,Furniture,7,6500,0.2,36400.0,34761.1,1638.9,Net Banking
+ORD0105,2025-03-15,CUST082,Corporate,Central,Indore,Retail,Office Chair,Furniture,8,6500,0.2,41600.0,31859.93,9740.07,UPI
+ORD0106,2025-08-15,CUST076,Corporate,West,Ahmedabad,Retail,Desk,Furniture,3,9000,0.0,27000.0,21740.77,5259.23,Debit Card
+ORD0107,2025-09-05,CUST049,Small Business,West,Pune,Distributor,Desk,Furniture,4,9000,0.15,30600.0,20836.67,9763.33,Debit Card
+ORD0108,2025-01-05,CUST088,Small Business,East,Kolkata,Distributor,Laptop,Electronics,7,55000,0.1,346500.0,270578.32,75921.68,Net Banking
+ORD0109,2025-11-22,CUST033,Small Business,East,Guwahati,Distributor,Office Chair,Furniture,6,6500,0.05,37050.0,23452.09,13597.91,Credit Card
+ORD0110,2025-01-18,CUST094,Consumer,North,Delhi,Retail,Laptop,Electronics,5,55000,0.15,233750.0,194283.36,39466.64,Debit Card
+ORD0111,2025-10-04,CUST047,Small Business,West,Ahmedabad,Retail,Headphones,Electronics,4,1800,0.05,6840.0,5663.84,1176.16,Credit Card
+ORD0112,2025-02-28,CUST010,Consumer,East,Kolkata,Distributor,Backpack,Accessories,5,1200,0.1,5400.0,4058.7,1341.3,Net Banking
+ORD0113,2025-01-08,CUST016,Corporate,Central,Indore,Distributor,Notebook,Stationery,2,80,0.15,136.0,99.42,36.58,Debit Card
+ORD0114,2025-12-12,CUST004,Small Business,Central,Nagpur,Retail,Pen Set,Stationery,6,150,0.0,900.0,551.82,348.18,Cash
+ORD0115,2025-11-29,CUST018,Consumer,South,Hyderabad,Retail,Smartphone,Electronics,8,22000,0.1,158400.0,116202.22,42197.78,Net Banking
+ORD0116,2025-03-11,CUST048,Small Business,North,Jaipur,Distributor,Smartphone,Electronics,4,22000,0.2,70400.0,57634.22,12765.78,Cash
+ORD0117,2025-12-02,CUST063,Small Business,West,Pune,Retail,Monitor,Electronics,3,12000,0.15,30600.0,20762.49,9837.51,UPI
+ORD0118,2025-05-01,CUST013,Small Business,East,Bhubaneswar,Distributor,Office Chair,Furniture,8,6500,0.15,44200.0,40610.52,3589.48,Debit Card
+ORD0119,2025-03-04,CUST106,Corporate,North,Delhi,Distributor,Pen Set,Stationery,5,150,0.05,712.5,604.67,107.83,Credit Card
+ORD0120,2025-05-05,CUST101,Small Business,Central,Bhopal,Online,Laptop,Electronics,1,55000,0.1,49500.0,44933.99,4566.01,Cash
+ORD0121,2025-06-18,CUST101,Small Business,South,Hyderabad,Retail,Monitor,Electronics,4,12000,0.05,45600.0,36435.82,9164.18,Credit Card
+ORD0122,2025-02-26,CUST004,Consumer,South,Hyderabad,Retail,Water Bottle,Accessories,5,450,0.05,2137.5,1639.09,498.41,Credit Card
+ORD0123,2025-05-16,CUST095,Corporate,Central,Nagpur,Online,Notebook,Stationery,1,80,0.05,76.0,45.13,30.87,UPI
+ORD0124,2025-10-31,CUST065,Consumer,West,Ahmedabad,Online,Backpack,Accessories,6,1200,0.2,5760.0,4172.0,1588.0,Cash
+ORD0125,2025-09-03,CUST055,Small Business,East,Kolkata,Retail,Backpack,Accessories,1,1200,0.0,1200.0,934.52,265.48,Net Banking
+ORD0126,2025-03-17,CUST036,Small Business,North,Jaipur,Distributor,Smartphone,Electronics,6,22000,0.2,105600.0,74940.91,30659.09,Cash
+ORD0127,2025-09-16,CUST013,Small Business,East,Kolkata,Distributor,Pen Set,Stationery,5,150,0.15,637.5,535.1,102.4,Cash
+ORD0128,2025-07-31,CUST059,Corporate,South,Chennai,Distributor,Pen Set,Stationery,8,150,0.05,1140.0,769.81,370.19,UPI
+ORD0129,2025-07-11,CUST088,Corporate,East,Kolkata,Online,Pen Set,Stationery,6,150,0.1,810.0,726.72,83.28,UPI
+ORD0130,2025-03-08,CUST076,Small Business,North,Jaipur,Retail,Pen Set,Stationery,2,150,0.1,270.0,210.07,59.93,UPI
+ORD0131,2025-05-28,CUST046,Consumer,West,Ahmedabad,Distributor,Notebook,Stationery,7,80,0.0,560.0,398.78,161.22,Credit Card
+ORD0132,2025-06-29,CUST048,Consumer,South,Chennai,Distributor,Backpack,Accessories,4,1200,0.0,4800.0,3735.6,1064.4,Credit Card
+ORD0133,2025-12-03,CUST035,Consumer,West,Mumbai,Retail,Water Bottle,Accessories,1,450,0.2,360.0,348.28,11.72,Debit Card
+ORD0134,2025-03-15,CUST052,Consumer,East,Kolkata,Distributor,Notebook,Stationery,1,80,0.05,76.0,56.23,19.77,UPI
+ORD0135,2025-08-03,CUST021,Corporate,North,Chandigarh,Distributor,Water Bottle,Accessories,4,450,0.15,1530.0,1210.47,319.53,Debit Card
+ORD0136,2025-03-21,CUST080,Consumer,Central,Nagpur,Online,Monitor,Electronics,2,12000,0.0,24000.0,14220.02,9779.98,Debit Card
+ORD0137,2025-08-15,CUST028,Small Business,West,Mumbai,Retail,Pen Set,Stationery,8,150,0.2,960.0,794.2,165.8,Net Banking
+ORD0138,2025-12-08,CUST029,Corporate,North,Jaipur,Online,Desk,Furniture,8,9000,0.2,57600.0,45595.67,12004.33,UPI
+ORD0139,2025-05-11,CUST016,Consumer,South,Chennai,Distributor,Desk,Furniture,4,9000,0.05,34200.0,22613.43,11586.57,Net Banking
+ORD0140,2025-12-27,CUST072,Small Business,South,Chennai,Online,Headphones,Electronics,7,1800,0.2,10080.0,7712.84,2367.16,Net Banking
+ORD0141,2025-02-09,CUST074,Corporate,North,Jaipur,Retail,Pen Set,Stationery,1,150,0.15,127.5,117.42,10.08,Net Banking
+ORD0142,2025-06-16,CUST080,Corporate,East,Guwahati,Retail,Smartphone,Electronics,7,22000,0.0,154000.0,91846.49,62153.51,UPI
+ORD0143,2025-10-29,CUST011,Corporate,West,Pune,Distributor,Smartphone,Electronics,4,22000,0.15,74800.0,57914.69,16885.31,Debit Card
+ORD0144,2025-09-19,CUST068,Small Business,South,Hyderabad,Retail,Notebook,Stationery,3,80,0.0,240.0,173.03,66.97,Debit Card
+ORD0145,2025-05-12,CUST078,Consumer,South,Bengaluru,Online,Office Chair,Furniture,2,6500,0.05,12350.0,7842.42,4507.58,Credit Card
+ORD0146,2025-11-26,CUST080,Corporate,West,Ahmedabad,Retail,Backpack,Accessories,8,1200,0.2,7680.0,6926.69,753.31,Credit Card
+ORD0147,2025-11-20,CUST036,Small Business,West,Mumbai,Retail,Smartphone,Electronics,8,22000,0.15,149600.0,111190.03,38409.97,Cash
+ORD0148,2025-01-20,CUST107,Corporate,North,Delhi,Distributor,Desk,Furniture,8,9000,0.15,61200.0,40705.94,20494.06,UPI
+ORD0149,2025-10-25,CUST102,Small Business,Central,Bhopal,Retail,Monitor,Electronics,7,12000,0.15,71400.0,58771.9,12628.1,Cash
+ORD0150,2025-03-19,CUST058,Consumer,South,Chennai,Distributor,Notebook,Stationery,8,80,0.2,512.0,517.49,-5.49,UPI
+ORD0151,2025-12-29,CUST057,Small Business,Central,Nagpur,Distributor,Headphones,Electronics,1,1800,0.05,1710.0,1202.75,507.25,Credit Card
+ORD0152,2025-07-29,CUST087,Small Business,East,Kolkata,Distributor,Notebook,Stationery,5,80,0.15,340.0,303.64,36.36,Debit Card
+ORD0153,2025-12-14,CUST033,Small Business,North,Jaipur,Distributor,Notebook,Stationery,2,80,0.2,128.0,104.7,23.3,Credit Card
+ORD0154,2025-06-08,CUST090,Small Business,East,Bhubaneswar,Online,Smartphone,Electronics,3,22000,0.1,59400.0,53544.35,5855.65,Cash
+ORD0155,2025-03-07,CUST107,Small Business,North,Jaipur,Distributor,Desk,Furniture,7,9000,0.1,56700.0,46048.68,10651.32,UPI
+ORD0156,2025-07-05,CUST028,Corporate,West,Pune,Online,Water Bottle,Accessories,6,450,0.0,2700.0,1710.16,989.84,Credit Card
+ORD0157,2025-02-21,CUST070,Small Business,South,Bengaluru,Online,Headphones,Electronics,2,1800,0.1,3240.0,2473.47,766.53,Debit Card
+ORD0158,2025-03-25,CUST089,Small Business,Central,Bhopal,Distributor,Headphones,Electronics,7,1800,0.05,11970.0,7545.24,4424.76,Net Banking
+ORD0159,2025-08-16,CUST097,Small Business,North,Chandigarh,Online,Pen Set,Stationery,6,150,0.05,855.0,643.37,211.63,Cash
+ORD0160,2025-07-08,CUST074,Corporate,South,Chennai,Retail,Desk,Furniture,8,9000,0.05,68400.0,52786.28,15613.72,Net Banking
+ORD0161,2025-04-13,CUST018,Corporate,Central,Bhopal,Distributor,Water Bottle,Accessories,7,450,0.05,2992.5,2413.97,578.53,Net Banking
+ORD0162,2025-03-05,CUST098,Consumer,East,Bhubaneswar,Retail,Water Bottle,Accessories,2,450,0.2,720.0,564.27,155.73,Cash
+ORD0163,2025-08-19,CUST120,Consumer,South,Chennai,Online,Pen Set,Stationery,2,150,0.05,285.0,236.66,48.34,Net Banking
+ORD0164,2025-02-11,CUST004,Corporate,Central,Bhopal,Distributor,Notebook,Stationery,4,80,0.15,272.0,208.39,63.61,Debit Card
+ORD0165,2025-08-30,CUST018,Small Business,South,Chennai,Retail,Headphones,Electronics,1,1800,0.1,1620.0,1328.29,291.71,Cash
+ORD0166,2025-04-21,CUST071,Small Business,North,Jaipur,Distributor,Smartphone,Electronics,1,22000,0.1,19800.0,17059.68,2740.32,Net Banking
+ORD0167,2025-03-04,CUST054,Small Business,North,Jaipur,Retail,Desk,Furniture,4,9000,0.1,32400.0,20264.12,12135.88,UPI
+ORD0168,2025-10-22,CUST019,Corporate,North,Chandigarh,Online,Backpack,Accessories,1,1200,0.2,960.0,738.39,221.61,Cash
+ORD0169,2025-12-07,CUST068,Corporate,East,Kolkata,Distributor,Office Chair,Furniture,7,6500,0.05,43225.0,33234.02,9990.98,Cash
+ORD0170,2025-08-29,CUST050,Corporate,Central,Indore,Distributor,Water Bottle,Accessories,1,450,0.15,382.5,252.79,129.71,UPI
+ORD0171,2025-12-03,CUST099,Small Business,East,Guwahati,Retail,Smartphone,Electronics,6,22000,0.05,125400.0,94991.08,30408.92,Credit Card
+ORD0172,2025-12-17,CUST090,Corporate,North,Jaipur,Online,Notebook,Stationery,6,80,0.05,456.0,324.22,131.78,Credit Card
+ORD0173,2025-04-14,CUST026,Consumer,North,Chandigarh,Retail,Backpack,Accessories,1,1200,0.1,1080.0,674.19,405.81,Cash
+ORD0174,2025-01-19,CUST025,Corporate,West,Pune,Online,Water Bottle,Accessories,8,450,0.1,3240.0,2712.2,527.8,Debit Card
+ORD0175,2025-07-24,CUST115,Corporate,East,Bhubaneswar,Online,Smartphone,Electronics,6,22000,0.15,112200.0,99091.49,13108.51,Net Banking
+ORD0176,2025-08-06,CUST078,Consumer,West,Ahmedabad,Retail,Notebook,Stationery,5,80,0.0,400.0,228.52,171.48,Debit Card
+ORD0177,2025-06-06,CUST092,Corporate,North,Delhi,Distributor,Smartphone,Electronics,6,22000,0.1,118800.0,88492.44,30307.56,Net Banking
+ORD0178,2025-11-11,CUST036,Small Business,East,Kolkata,Online,Backpack,Accessories,1,1200,0.1,1080.0,983.4,96.6,Net Banking
+ORD0179,2025-03-15,CUST087,Corporate,East,Kolkata,Online,Water Bottle,Accessories,3,450,0.0,1350.0,1051.84,298.16,UPI
+ORD0180,2025-10-18,CUST020,Small Business,South,Chennai,Retail,Notebook,Stationery,6,80,0.15,408.0,268.2,139.8,Debit Card
+ORD0181,2025-07-07,CUST084,Corporate,West,Mumbai,Online,Smartphone,Electronics,3,22000,0.2,52800.0,43392.97,9407.03,UPI
+ORD0182,2025-03-02,CUST034,Small Business,South,Chennai,Online,Backpack,Accessories,7,1200,0.2,6720.0,5213.71,1506.29,Cash
+ORD0183,2025-03-11,CUST058,Consumer,East,Guwahati,Retail,Backpack,Accessories,4,1200,0.0,4800.0,3745.26,1054.74,UPI
+ORD0184,2025-10-05,CUST039,Consumer,East,Guwahati,Distributor,Notebook,Stationery,2,80,0.2,128.0,100.54,27.46,Credit Card
+ORD0185,2025-04-13,CUST031,Corporate,East,Kolkata,Retail,Water Bottle,Accessories,4,450,0.0,1800.0,1374.94,425.06,Cash
+ORD0186,2025-03-08,CUST012,Consumer,Central,Indore,Retail,Notebook,Stationery,8,80,0.2,512.0,457.74,54.26,Net Banking
+ORD0187,2025-02-07,CUST041,Small Business,Central,Bhopal,Retail,Pen Set,Stationery,7,150,0.2,840.0,613.03,226.97,Net Banking
+ORD0188,2025-11-24,CUST099,Consumer,Central,Indore,Distributor,Notebook,Stationery,3,80,0.2,192.0,170.09,21.91,UPI
+ORD0189,2025-03-26,CUST120,Small Business,North,Delhi,Retail,Water Bottle,Accessories,3,450,0.1,1215.0,801.54,413.46,Cash
+ORD0190,2025-11-22,CUST036,Consumer,East,Guwahati,Retail,Smartphone,Electronics,5,22000,0.05,104500.0,88903.64,15596.36,Cash
+ORD0191,2025-10-25,CUST085,Small Business,Central,Nagpur,Distributor,Smartphone,Electronics,3,22000,0.2,52800.0,39047.74,13752.26,Debit Card
+ORD0192,2025-01-24,CUST099,Small Business,Central,Indore,Distributor,Laptop,Electronics,1,55000,0.0,55000.0,44335.92,10664.08,Credit Card
+ORD0193,2025-11-18,CUST083,Corporate,Central,Indore,Online,Pen Set,Stationery,1,150,0.15,127.5,104.6,22.9,Net Banking
+ORD0194,2025-03-22,CUST062,Corporate,East,Kolkata,Retail,Backpack,Accessories,2,1200,0.0,2400.0,1604.86,795.14,Cash
+ORD0195,2025-07-24,CUST048,Small Business,South,Bengaluru,Online,Notebook,Stationery,6,80,0.1,432.0,280.95,151.05,Debit Card
+ORD0196,2025-08-19,CUST013,Consumer,South,Chennai,Retail,Backpack,Accessories,2,1200,0.1,2160.0,1480.65,679.35,Cash
+ORD0197,2025-10-23,CUST025,Consumer,West,Pune,Distributor,Office Chair,Furniture,3,6500,0.1,17550.0,14521.74,3028.26,Net Banking
+ORD0198,2025-02-16,CUST065,Corporate,West,Mumbai,Online,Desk,Furniture,8,9000,0.0,72000.0,57975.33,14024.67,Cash
+ORD0199,2025-09-11,CUST108,Small Business,East,Guwahati,Retail,Laptop,Electronics,1,55000,0.1,49500.0,39123.15,10376.85,Debit Card
+ORD0200,2025-03-10,CUST094,Corporate,Central,Indore,Retail,Laptop,Electronics,2,55000,0.15,93500.0,86708.94,6791.06,UPI
+ORD0201,2025-10-11,CUST050,Small Business,West,Pune,Distributor,Laptop,Electronics,4,55000,0.1,198000.0,138142.94,59857.06,Debit Card
+ORD0202,2025-02-19,CUST102,Corporate,Central,Nagpur,Retail,Monitor,Electronics,2,12000,0.05,22800.0,15752.5,7047.5,Credit Card
+ORD0203,2025-01-21,CUST018,Small Business,South,Chennai,Retail,Monitor,Electronics,7,12000,0.2,67200.0,47227.48,19972.52,Cash
+ORD0204,2025-11-10,CUST051,Small Business,West,Ahmedabad,Retail,Headphones,Electronics,3,1800,0.1,4860.0,3434.42,1425.58,Cash
+ORD0205,2025-06-03,CUST003,Corporate,East,Bhubaneswar,Distributor,Water Bottle,Accessories,8,450,0.2,2880.0,2441.6,438.4,UPI
+ORD0206,2025-11-02,CUST084,Small Business,West,Ahmedabad,Online,Monitor,Electronics,5,12000,0.0,60000.0,40688.36,19311.64,UPI
+ORD0207,2025-11-19,CUST100,Corporate,Central,Bhopal,Distributor,Backpack,Accessories,3,1200,0.2,2880.0,2680.99,199.01,Credit Card
+ORD0208,2025-01-10,CUST054,Consumer,North,Chandigarh,Distributor,Monitor,Electronics,2,12000,0.05,22800.0,16057.93,6742.07,Credit Card
+ORD0209,2025-12-28,CUST027,Small Business,West,Pune,Distributor,Water Bottle,Accessories,8,450,0.0,3600.0,2114.22,1485.78,Net Banking
+ORD0210,2025-08-24,CUST044,Small Business,Central,Indore,Distributor,Pen Set,Stationery,6,150,0.05,855.0,716.65,138.35,Debit Card
+ORD0211,2025-05-23,CUST029,Corporate,Central,Indore,Distributor,Backpack,Accessories,4,1200,0.05,4560.0,3363.28,1196.72,Credit Card
+ORD0212,2025-10-14,CUST102,Small Business,West,Pune,Retail,Notebook,Stationery,8,80,0.1,576.0,513.34,62.66,UPI
+ORD0213,2025-06-26,CUST103,Consumer,Central,Indore,Online,Water Bottle,Accessories,7,450,0.15,2677.5,2544.39,133.11,Debit Card
+ORD0214,2025-09-03,CUST106,Small Business,North,Chandigarh,Distributor,Notebook,Stationery,8,80,0.1,576.0,388.98,187.02,Debit Card
+ORD0215,2025-01-26,CUST068,Consumer,South,Bengaluru,Online,Smartphone,Electronics,4,22000,0.05,83600.0,64315.26,19284.74,UPI
+ORD0216,2025-02-21,CUST018,Consumer,North,Jaipur,Online,Pen Set,Stationery,6,150,0.15,765.0,660.53,104.47,Net Banking
+ORD0217,2025-06-14,CUST008,Consumer,West,Ahmedabad,Distributor,Backpack,Accessories,4,1200,0.1,4320.0,3009.9,1310.1,Credit Card
+ORD0218,2025-04-01,CUST005,Corporate,Central,Indore,Online,Laptop,Electronics,3,55000,0.15,140250.0,132356.25,7893.75,Debit Card
+ORD0219,2025-11-05,CUST043,Corporate,North,Chandigarh,Distributor,Laptop,Electronics,5,55000,0.2,220000.0,159217.08,60782.92,Cash
+ORD0220,2025-08-28,CUST104,Consumer,Central,Indore,Online,Backpack,Accessories,3,1200,0.2,2880.0,2245.2,634.8,Net Banking
+ORD0221,2025-06-01,CUST097,Consumer,East,Kolkata,Distributor,Headphones,Electronics,1,1800,0.1,1620.0,1265.94,354.06,Net Banking
+ORD0222,2025-07-25,CUST024,Consumer,West,Pune,Retail,Water Bottle,Accessories,6,450,0.0,2700.0,1972.89,727.11,Credit Card
+ORD0223,2025-08-17,CUST043,Corporate,North,Jaipur,Distributor,Desk,Furniture,7,9000,0.05,59850.0,47471.4,12378.6,Cash
+ORD0224,2025-02-01,CUST060,Corporate,North,Delhi,Retail,Desk,Furniture,6,9000,0.05,51300.0,39436.32,11863.68,Cash
+ORD0225,2025-11-11,CUST018,Corporate,East,Kolkata,Retail,Smartphone,Electronics,5,22000,0.1,99000.0,67059.22,31940.78,Cash
+ORD0226,2025-12-07,CUST098,Consumer,East,Guwahati,Distributor,Pen Set,Stationery,8,150,0.2,960.0,927.5,32.5,UPI
+ORD0227,2025-10-16,CUST107,Small Business,Central,Nagpur,Online,Backpack,Accessories,6,1200,0.0,7200.0,4178.13,3021.87,Cash
+ORD0228,2025-09-24,CUST088,Consumer,Central,Nagpur,Distributor,Headphones,Electronics,3,1800,0.1,4860.0,3614.2,1245.8,Net Banking
+ORD0229,2025-08-21,CUST054,Corporate,North,Jaipur,Online,Water Bottle,Accessories,8,450,0.0,3600.0,2108.25,1491.75,Cash
+ORD0230,2025-05-11,CUST096,Consumer,West,Ahmedabad,Online,Desk,Furniture,1,9000,0.15,7650.0,6933.98,716.02,UPI
+ORD0231,2025-01-31,CUST009,Corporate,West,Mumbai,Retail,Notebook,Stationery,2,80,0.2,128.0,128.37,-0.37,Net Banking
+ORD0232,2025-07-15,CUST118,Corporate,South,Chennai,Online,Headphones,Electronics,7,1800,0.1,11340.0,8455.92,2884.08,Cash
+ORD0233,2025-10-03,CUST017,Small Business,South,Hyderabad,Online,Notebook,Stationery,2,80,0.05,152.0,104.98,47.02,UPI
+ORD0234,2025-07-14,CUST032,Corporate,East,Bhubaneswar,Online,Backpack,Accessories,7,1200,0.2,6720.0,6487.38,232.62,Debit Card
+ORD0235,2025-11-11,CUST114,Consumer,South,Hyderabad,Online,Smartphone,Electronics,1,22000,0.15,18700.0,16650.36,2049.64,UPI
+ORD0236,2025-11-03,CUST112,Consumer,North,Delhi,Distributor,Monitor,Electronics,1,12000,0.15,10200.0,8777.36,1422.64,UPI
+ORD0237,2025-04-22,CUST100,Consumer,West,Mumbai,Distributor,Backpack,Accessories,4,1200,0.2,3840.0,3617.68,222.32,Debit Card
+ORD0238,2025-11-03,CUST105,Corporate,South,Hyderabad,Retail,Monitor,Electronics,6,12000,0.2,57600.0,54618.14,2981.86,Credit Card
+ORD0239,2025-05-21,CUST076,Small Business,Central,Bhopal,Distributor,Office Chair,Furniture,7,6500,0.1,40950.0,25773.86,15176.14,Net Banking
+ORD0240,2025-11-26,CUST101,Small Business,Central,Indore,Distributor,Backpack,Accessories,1,1200,0.1,1080.0,877.51,202.49,Net Banking
+ORD0241,2025-04-05,CUST061,Consumer,West,Mumbai,Retail,Headphones,Electronics,5,1800,0.15,7650.0,6783.23,866.77,Credit Card
+ORD0242,2025-10-13,CUST050,Consumer,West,Pune,Online,Laptop,Electronics,7,55000,0.15,327250.0,266842.65,60407.35,Debit Card
+ORD0243,2025-10-02,CUST025,Consumer,North,Chandigarh,Retail,Backpack,Accessories,6,1200,0.0,7200.0,5368.59,1831.41,Cash
+ORD0244,2025-10-28,CUST072,Consumer,Central,Indore,Online,Laptop,Electronics,2,55000,0.05,104500.0,82011.87,22488.13,Debit Card
+ORD0245,2025-03-02,CUST097,Corporate,East,Kolkata,Distributor,Laptop,Electronics,4,55000,0.05,209000.0,165364.63,43635.37,Cash
+ORD0246,2025-06-14,CUST049,Corporate,South,Bengaluru,Distributor,Pen Set,Stationery,4,150,0.2,480.0,455.63,24.37,Debit Card
+ORD0247,2025-09-12,CUST103,Small Business,East,Bhubaneswar,Retail,Desk,Furniture,6,9000,0.2,43200.0,36494.34,6705.66,Credit Card
+ORD0248,2025-10-16,CUST095,Consumer,East,Kolkata,Retail,Notebook,Stationery,7,80,0.0,560.0,438.65,121.35,Cash
+ORD0249,2025-03-20,CUST030,Corporate,Central,Nagpur,Online,Monitor,Electronics,7,12000,0.1,75600.0,50649.63,24950.37,Net Banking
+ORD0250,2025-11-25,CUST059,Consumer,Central,Nagpur,Retail,Notebook,Stationery,5,80,0.15,340.0,299.88,40.12,Credit Card
+ORD0251,2025-10-05,CUST008,Small Business,South,Hyderabad,Online,Water Bottle,Accessories,8,450,0.05,3420.0,2942.59,477.41,UPI
+ORD0252,2025-02-04,CUST002,Consumer,North,Jaipur,Retail,Pen Set,Stationery,3,150,0.05,427.5,333.42,94.08,Debit Card
+ORD0253,2025-01-09,CUST071,Corporate,North,Delhi,Online,Monitor,Electronics,8,12000,0.15,81600.0,52971.39,28628.61,Cash
+ORD0254,2025-09-15,CUST087,Corporate,East,Kolkata,Online,Water Bottle,Accessories,5,450,0.0,2250.0,1731.49,518.51,UPI
+ORD0255,2025-11-14,CUST105,Corporate,Central,Indore,Retail,Headphones,Electronics,4,1800,0.05,6840.0,4983.43,1856.57,UPI
+ORD0256,2025-05-05,CUST029,Corporate,East,Guwahati,Online,Pen Set,Stationery,8,150,0.2,960.0,980.84,-20.84,UPI
+ORD0257,2025-10-10,CUST082,Consumer,North,Jaipur,Online,Pen Set,Stationery,7,150,0.15,892.5,712.45,180.05,UPI
+ORD0258,2025-02-18,CUST118,Consumer,West,Mumbai,Online,Pen Set,Stationery,6,150,0.2,720.0,712.43,7.57,Cash
+ORD0259,2025-12-17,CUST116,Small Business,West,Ahmedabad,Distributor,Desk,Furniture,1,9000,0.0,9000.0,7199.17,1800.83,UPI
+ORD0260,2025-10-28,CUST106,Small Business,South,Chennai,Online,Notebook,Stationery,1,80,0.05,76.0,47.11,28.89,Debit Card
+ORD0261,2025-07-19,CUST070,Corporate,South,Chennai,Distributor,Monitor,Electronics,4,12000,0.2,38400.0,35174.37,3225.63,Credit Card
+ORD0262,2025-02-20,CUST108,Consumer,North,Chandigarh,Distributor,Water Bottle,Accessories,6,450,0.0,2700.0,1803.64,896.36,Cash
+ORD0263,2025-11-21,CUST058,Corporate,Central,Bhopal,Retail,Pen Set,Stationery,6,150,0.0,900.0,561.42,338.58,Cash
+ORD0264,2025-12-05,CUST099,Small Business,West,Pune,Online,Pen Set,Stationery,3,150,0.2,360.0,293.68,66.32,UPI
+ORD0265,2025-12-31,CUST020,Small Business,North,Chandigarh,Retail,Desk,Furniture,3,9000,0.15,22950.0,20564.56,2385.44,Debit Card
+ORD0266,2025-08-16,CUST035,Consumer,North,Delhi,Online,Smartphone,Electronics,1,22000,0.1,19800.0,14237.91,5562.09,Credit Card
+ORD0267,2025-01-14,CUST071,Consumer,West,Ahmedabad,Distributor,Backpack,Accessories,7,1200,0.0,8400.0,4823.26,3576.74,Debit Card
+ORD0268,2025-07-18,CUST093,Small Business,West,Mumbai,Distributor,Laptop,Electronics,5,55000,0.15,233750.0,209103.31,24646.69,Cash
+ORD0269,2025-05-18,CUST064,Consumer,South,Hyderabad,Online,Pen Set,Stationery,3,150,0.05,427.5,284.09,143.41,Net Banking
+ORD0270,2025-02-09,CUST032,Small Business,East,Guwahati,Retail,Pen Set,Stationery,5,150,0.15,637.5,485.63,151.87,Cash
+ORD0271,2025-03-11,CUST051,Corporate,Central,Nagpur,Retail,Office Chair,Furniture,8,6500,0.0,52000.0,32877.4,19122.6,Debit Card
+ORD0272,2025-03-11,CUST078,Small Business,West,Mumbai,Retail,Notebook,Stationery,7,80,0.2,448.0,353.43,94.57,Debit Card
+ORD0273,2025-12-22,CUST074,Consumer,South,Chennai,Retail,Pen Set,Stationery,6,150,0.1,810.0,648.8,161.2,Debit Card
+ORD0274,2025-04-13,CUST070,Consumer,West,Ahmedabad,Distributor,Notebook,Stationery,2,80,0.2,128.0,113.58,14.42,UPI
+ORD0275,2025-12-21,CUST109,Corporate,West,Ahmedabad,Retail,Office Chair,Furniture,8,6500,0.1,46800.0,29570.99,17229.01,Credit Card
+ORD0276,2025-08-05,CUST010,Corporate,East,Guwahati,Retail,Office Chair,Furniture,5,6500,0.05,30875.0,24799.15,6075.85,Cash
+ORD0277,2025-01-19,CUST047,Small Business,West,Ahmedabad,Distributor,Water Bottle,Accessories,7,450,0.2,2520.0,2405.01,114.99,UPI
+ORD0278,2025-11-28,CUST073,Small Business,North,Jaipur,Distributor,Office Chair,Furniture,6,6500,0.05,37050.0,27901.5,9148.5,Net Banking
+ORD0279,2025-02-20,CUST066,Small Business,East,Guwahati,Distributor,Pen Set,Stationery,2,150,0.0,300.0,185.96,114.04,Cash
+ORD0280,2025-07-20,CUST087,Small Business,Central,Nagpur,Distributor,Office Chair,Furniture,8,6500,0.1,46800.0,35101.41,11698.59,Credit Card
+ORD0281,2025-06-01,CUST011,Consumer,East,Guwahati,Online,Laptop,Electronics,8,55000,0.0,440000.0,291417.88,148582.12,Debit Card
+ORD0282,2025-09-24,CUST061,Consumer,East,Bhubaneswar,Distributor,Notebook,Stationery,8,80,0.05,608.0,435.45,172.55,Net Banking
+ORD0283,2025-12-30,CUST109,Corporate,East,Guwahati,Online,Smartphone,Electronics,5,22000,0.0,110000.0,63918.03,46081.97,Credit Card
+ORD0284,2025-03-23,CUST055,Corporate,South,Hyderabad,Retail,Water Bottle,Accessories,3,450,0.2,1080.0,863.15,216.85,Credit Card
+ORD0285,2025-11-11,CUST058,Small Business,South,Chennai,Retail,Pen Set,Stationery,7,150,0.0,1050.0,827.86,222.14,UPI
+ORD0286,2025-10-23,CUST112,Small Business,South,Hyderabad,Retail,Office Chair,Furniture,5,6500,0.0,32500.0,18767.87,13732.13,Debit Card
+ORD0287,2025-12-10,CUST068,Small Business,South,Chennai,Distributor,Backpack,Accessories,2,1200,0.1,2160.0,1878.99,281.01,Net Banking
+ORD0288,2025-06-30,CUST080,Consumer,Central,Nagpur,Distributor,Pen Set,Stationery,2,150,0.1,270.0,233.49,36.51,Debit Card
+ORD0289,2025-06-10,CUST040,Consumer,Central,Bhopal,Retail,Monitor,Electronics,2,12000,0.05,22800.0,13963.74,8836.26,Credit Card
+ORD0290,2025-03-12,CUST055,Consumer,Central,Indore,Distributor,Pen Set,Stationery,7,150,0.2,840.0,740.46,99.54,Cash
+ORD0291,2025-05-28,CUST041,Corporate,South,Bengaluru,Online,Water Bottle,Accessories,3,450,0.15,1147.5,793.64,353.86,Debit Card
+ORD0292,2025-07-16,CUST065,Small Business,North,Chandigarh,Retail,Backpack,Accessories,3,1200,0.05,3420.0,2916.84,503.16,Net Banking
+ORD0293,2025-02-12,CUST102,Consumer,West,Pune,Online,Backpack,Accessories,8,1200,0.05,9120.0,6745.51,2374.49,Debit Card
+ORD0294,2025-08-23,CUST099,Corporate,South,Bengaluru,Distributor,Water Bottle,Accessories,5,450,0.05,2137.5,1581.13,556.37,UPI
+ORD0295,2025-07-07,CUST097,Consumer,Central,Nagpur,Retail,Smartphone,Electronics,5,22000,0.2,88000.0,76598.69,11401.31,Cash
+ORD0296,2025-06-02,CUST005,Corporate,South,Chennai,Retail,Pen Set,Stationery,2,150,0.05,285.0,235.86,49.14,UPI
+ORD0297,2025-10-29,CUST111,Small Business,West,Ahmedabad,Distributor,Smartphone,Electronics,4,22000,0.05,83600.0,64773.81,18826.19,Net Banking
+ORD0298,2025-04-16,CUST073,Corporate,South,Bengaluru,Retail,Monitor,Electronics,3,12000,0.05,34200.0,27628.88,6571.12,Cash
+ORD0299,2025-05-29,CUST110,Small Business,Central,Nagpur,Online,Headphones,Electronics,6,1800,0.1,9720.0,7610.1,2109.9,Credit Card
+ORD0300,2025-12-26,CUST032,Consumer,West,Ahmedabad,Retail,Laptop,Electronics,5,55000,0.05,261250.0,215556.35,45693.65,Credit Card
+ORD0301,2025-11-20,CUST054,Corporate,West,Pune,Online,Backpack,Accessories,3,1200,0.2,2880.0,2241.19,638.81,UPI
+ORD0302,2025-08-21,CUST042,Small Business,West,Mumbai,Distributor,Water Bottle,Accessories,5,450,0.1,2025.0,1814.78,210.22,UPI
+ORD0303,2025-07-23,CUST055,Consumer,West,Pune,Retail,Notebook,Stationery,2,80,0.2,128.0,97.41,30.59,Debit Card
+ORD0304,2025-09-06,CUST115,Small Business,East,Kolkata,Online,Notebook,Stationery,3,80,0.2,192.0,183.08,8.92,UPI
+ORD0305,2025-08-14,CUST055,Consumer,West,Ahmedabad,Online,Laptop,Electronics,2,55000,0.05,104500.0,74058.59,30441.41,Debit Card
+ORD0306,2025-05-09,CUST086,Small Business,South,Hyderabad,Online,Desk,Furniture,2,9000,0.1,16200.0,10300.56,5899.44,Net Banking
+ORD0307,2025-12-27,CUST028,Corporate,East,Kolkata,Online,Office Chair,Furniture,7,6500,0.0,45500.0,26194.33,19305.67,Cash
+ORD0308,2025-01-05,CUST105,Consumer,South,Chennai,Distributor,Water Bottle,Accessories,8,450,0.0,3600.0,2656.12,943.88,Credit Card
+ORD0309,2025-02-15,CUST014,Consumer,West,Pune,Retail,Smartphone,Electronics,4,22000,0.15,74800.0,65762.94,9037.06,Debit Card
+ORD0310,2025-02-05,CUST002,Small Business,South,Bengaluru,Online,Pen Set,Stationery,3,150,0.05,427.5,311.96,115.54,Net Banking
+ORD0311,2025-11-12,CUST111,Consumer,East,Kolkata,Online,Office Chair,Furniture,3,6500,0.15,16575.0,14339.77,2235.23,Credit Card
+ORD0312,2025-08-08,CUST018,Consumer,North,Chandigarh,Distributor,Monitor,Electronics,7,12000,0.1,75600.0,53332.94,22267.06,UPI
+ORD0313,2025-12-04,CUST027,Small Business,South,Bengaluru,Distributor,Water Bottle,Accessories,5,450,0.0,2250.0,1769.57,480.43,Credit Card
+ORD0314,2025-09-11,CUST031,Corporate,West,Ahmedabad,Distributor,Desk,Furniture,1,9000,0.05,8550.0,5887.7,2662.3,UPI
+ORD0315,2025-03-09,CUST108,Small Business,Central,Indore,Retail,Laptop,Electronics,6,55000,0.1,297000.0,215967.29,81032.71,Cash
+ORD0316,2025-10-28,CUST034,Consumer,South,Hyderabad,Online,Backpack,Accessories,2,1200,0.0,2400.0,1363.76,1036.24,Net Banking
+ORD0317,2025-12-26,CUST082,Small Business,Central,Nagpur,Distributor,Desk,Furniture,7,9000,0.15,53550.0,41492.74,12057.26,Credit Card
+ORD0318,2025-09-19,CUST104,Consumer,East,Guwahati,Retail,Smartphone,Electronics,5,22000,0.0,110000.0,87851.47,22148.53,Net Banking
+ORD0319,2025-05-03,CUST012,Corporate,Central,Bhopal,Retail,Smartphone,Electronics,5,22000,0.15,93500.0,62219.81,31280.19,Cash
+ORD0320,2025-03-03,CUST018,Small Business,Central,Bhopal,Online,Laptop,Electronics,5,55000,0.05,261250.0,152190.37,109059.63,Net Banking
+ORD0321,2025-07-10,CUST100,Corporate,East,Guwahati,Online,Water Bottle,Accessories,5,450,0.05,2137.5,1314.61,822.89,UPI
+ORD0322,2025-02-02,CUST074,Small Business,East,Kolkata,Retail,Pen Set,Stationery,5,150,0.2,600.0,465.75,134.25,Net Banking
+ORD0323,2025-10-18,CUST021,Corporate,Central,Bhopal,Distributor,Notebook,Stationery,1,80,0.15,68.0,47.6,20.4,UPI
+ORD0324,2025-01-07,CUST061,Corporate,South,Chennai,Online,Water Bottle,Accessories,1,450,0.0,450.0,277.21,172.79,Credit Card
+ORD0325,2025-06-14,CUST118,Small Business,North,Chandigarh,Retail,Water Bottle,Accessories,7,450,0.05,2992.5,1943.65,1048.85,UPI
+ORD0326,2025-12-11,CUST023,Consumer,Central,Nagpur,Online,Notebook,Stationery,2,80,0.2,128.0,126.96,1.04,Net Banking
+ORD0327,2025-06-17,CUST059,Consumer,North,Chandigarh,Online,Backpack,Accessories,5,1200,0.1,5400.0,3439.94,1960.06,Debit Card
+ORD0328,2025-07-08,CUST064,Consumer,Central,Nagpur,Distributor,Desk,Furniture,4,9000,0.15,30600.0,25551.24,5048.76,Credit Card
+ORD0329,2025-04-30,CUST082,Small Business,South,Hyderabad,Retail,Laptop,Electronics,7,55000,0.0,385000.0,268043.62,116956.38,UPI
+ORD0330,2025-09-29,CUST054,Corporate,West,Mumbai,Online,Desk,Furniture,2,9000,0.05,17100.0,14677.94,2422.06,Debit Card
+ORD0331,2025-07-31,CUST048,Corporate,North,Jaipur,Online,Laptop,Electronics,4,55000,0.2,176000.0,162630.31,13369.69,Cash
+ORD0332,2025-02-08,CUST008,Corporate,North,Jaipur,Online,Water Bottle,Accessories,3,450,0.15,1147.5,958.25,189.25,Credit Card
+ORD0333,2025-12-25,CUST042,Corporate,East,Bhubaneswar,Retail,Desk,Furniture,6,9000,0.15,45900.0,41829.1,4070.9,Credit Card
+ORD0334,2025-02-25,CUST022,Corporate,North,Chandigarh,Retail,Office Chair,Furniture,3,6500,0.2,15600.0,11543.24,4056.76,Net Banking
+ORD0335,2025-08-20,CUST034,Consumer,North,Delhi,Online,Water Bottle,Accessories,6,450,0.05,2565.0,1709.76,855.24,Debit Card
+ORD0336,2025-03-17,CUST032,Corporate,Central,Indore,Distributor,Laptop,Electronics,4,55000,0.1,198000.0,126418.05,71581.95,UPI
+ORD0337,2025-07-27,CUST072,Small Business,East,Guwahati,Online,Desk,Furniture,3,9000,0.0,27000.0,21080.04,5919.96,UPI
+ORD0338,2025-01-07,CUST100,Consumer,West,Mumbai,Online,Smartphone,Electronics,3,22000,0.0,66000.0,37398.94,28601.06,Net Banking
+ORD0339,2025-01-12,CUST026,Small Business,East,Bhubaneswar,Online,Smartphone,Electronics,5,22000,0.0,110000.0,90115.69,19884.31,UPI
+ORD0340,2025-01-26,CUST074,Corporate,East,Guwahati,Retail,Smartphone,Electronics,1,22000,0.15,18700.0,13097.86,5602.14,Net Banking
+ORD0341,2025-07-01,CUST024,Corporate,North,Chandigarh,Retail,Pen Set,Stationery,7,150,0.05,997.5,638.37,359.13,Credit Card
+ORD0342,2025-09-13,CUST071,Corporate,North,Delhi,Online,Monitor,Electronics,4,12000,0.1,43200.0,31739.42,11460.58,Debit Card
+ORD0343,2025-11-26,CUST068,Consumer,West,Ahmedabad,Distributor,Headphones,Electronics,7,1800,0.05,11970.0,9939.59,2030.41,UPI
+ORD0344,2025-09-06,CUST073,Small Business,West,Pune,Retail,Notebook,Stationery,8,80,0.2,512.0,411.45,100.55,Debit Card
+ORD0345,2025-04-23,CUST104,Corporate,South,Hyderabad,Retail,Laptop,Electronics,6,55000,0.2,264000.0,184110.94,79889.06,Cash
+ORD0346,2025-02-21,CUST031,Corporate,East,Guwahati,Distributor,Monitor,Electronics,4,12000,0.05,45600.0,29612.23,15987.77,UPI
+ORD0347,2025-03-30,CUST076,Corporate,South,Bengaluru,Distributor,Monitor,Electronics,7,12000,0.1,75600.0,50193.96,25406.04,Debit Card
+ORD0348,2025-10-16,CUST025,Corporate,Central,Nagpur,Retail,Laptop,Electronics,6,55000,0.2,264000.0,194161.31,69838.69,Credit Card
+ORD0349,2025-04-30,CUST003,Small Business,West,Pune,Online,Laptop,Electronics,2,55000,0.0,110000.0,78369.38,31630.62,Debit Card
+ORD0350,2025-04-01,CUST109,Corporate,Central,Bhopal,Online,Office Chair,Furniture,3,6500,0.1,17550.0,15562.38,1987.62,Credit Card
+ORD0351,2025-07-06,CUST048,Small Business,Central,Nagpur,Retail,Headphones,Electronics,2,1800,0.2,2880.0,2913.66,-33.66,Cash
+ORD0352,2025-03-11,CUST094,Corporate,North,Jaipur,Retail,Notebook,Stationery,5,80,0.1,360.0,325.39,34.61,Debit Card
+ORD0353,2025-12-07,CUST023,Corporate,South,Chennai,Distributor,Water Bottle,Accessories,6,450,0.05,2565.0,1914.34,650.66,Debit Card
+ORD0354,2025-07-20,CUST099,Small Business,South,Hyderabad,Online,Headphones,Electronics,1,1800,0.2,1440.0,1403.47,36.53,Cash
+ORD0355,2025-02-23,CUST019,Corporate,East,Guwahati,Online,Monitor,Electronics,4,12000,0.2,38400.0,38539.47,-139.47,Credit Card
+ORD0356,2025-12-29,CUST094,Corporate,East,Bhubaneswar,Online,Notebook,Stationery,3,80,0.0,240.0,175.42,64.58,Debit Card
+ORD0357,2025-05-12,CUST093,Consumer,South,Hyderabad,Retail,Office Chair,Furniture,2,6500,0.1,11700.0,9912.44,1787.56,Net Banking
+ORD0358,2025-07-13,CUST049,Consumer,West,Pune,Distributor,Headphones,Electronics,7,1800,0.15,10710.0,8124.89,2585.11,Credit Card
+ORD0359,2025-05-31,CUST034,Consumer,South,Hyderabad,Retail,Backpack,Accessories,2,1200,0.0,2400.0,1333.01,1066.99,Credit Card
+ORD0360,2025-02-17,CUST079,Corporate,West,Ahmedabad,Online,Headphones,Electronics,2,1800,0.2,2880.0,2308.49,571.51,Net Banking
+ORD0361,2025-01-28,CUST027,Consumer,South,Chennai,Distributor,Monitor,Electronics,7,12000,0.05,79800.0,48496.53,31303.47,Cash
+ORD0362,2025-05-02,CUST051,Small Business,Central,Nagpur,Retail,Desk,Furniture,5,9000,0.1,40500.0,25915.38,14584.62,Credit Card
+ORD0363,2025-02-14,CUST085,Small Business,North,Jaipur,Retail,Notebook,Stationery,1,80,0.15,68.0,50.36,17.64,Credit Card
+ORD0364,2025-11-23,CUST011,Corporate,North,Delhi,Retail,Laptop,Electronics,4,55000,0.05,209000.0,138333.6,70666.4,Net Banking
+ORD0365,2025-11-25,CUST024,Corporate,West,Pune,Retail,Backpack,Accessories,5,1200,0.0,6000.0,4181.48,1818.52,Credit Card
+ORD0366,2025-08-27,CUST108,Corporate,West,Ahmedabad,Online,Laptop,Electronics,5,55000,0.15,233750.0,170807.51,62942.49,Credit Card
+ORD0367,2025-07-31,CUST076,Consumer,North,Jaipur,Online,Smartphone,Electronics,6,22000,0.2,105600.0,107195.95,-1595.95,Net Banking
+ORD0368,2025-05-01,CUST011,Corporate,Central,Nagpur,Online,Pen Set,Stationery,8,150,0.2,960.0,814.31,145.69,Cash
+ORD0369,2025-08-18,CUST022,Consumer,Central,Bhopal,Online,Water Bottle,Accessories,3,450,0.0,1350.0,805.51,544.49,UPI
+ORD0370,2025-11-18,CUST077,Corporate,West,Pune,Distributor,Smartphone,Electronics,7,22000,0.05,146300.0,90848.78,55451.22,UPI
+ORD0371,2025-06-16,CUST067,Corporate,North,Delhi,Distributor,Pen Set,Stationery,7,150,0.2,840.0,820.35,19.65,Cash
+ORD0372,2025-08-01,CUST073,Small Business,Central,Nagpur,Online,Water Bottle,Accessories,7,450,0.0,3150.0,1859.77,1290.23,UPI
+ORD0373,2025-06-26,CUST034,Corporate,Central,Nagpur,Retail,Smartphone,Electronics,5,22000,0.2,88000.0,86573.44,1426.56,Cash
+ORD0374,2025-05-22,CUST080,Small Business,Central,Nagpur,Distributor,Backpack,Accessories,1,1200,0.05,1140.0,790.56,349.44,Net Banking
+ORD0375,2025-01-26,CUST118,Corporate,North,Chandigarh,Online,Pen Set,Stationery,6,150,0.05,855.0,676.22,178.78,Debit Card
+ORD0376,2025-12-23,CUST112,Consumer,East,Kolkata,Retail,Desk,Furniture,5,9000,0.15,38250.0,33070.95,5179.05,Net Banking
+ORD0377,2025-11-27,CUST057,Consumer,East,Bhubaneswar,Distributor,Desk,Furniture,7,9000,0.2,50400.0,36168.77,14231.23,Net Banking
+ORD0378,2025-03-23,CUST091,Small Business,Central,Indore,Online,Notebook,Stationery,1,80,0.2,64.0,45.42,18.58,Cash
+ORD0379,2025-04-13,CUST032,Consumer,Central,Indore,Online,Laptop,Electronics,3,55000,0.05,156750.0,128037.31,28712.69,Debit Card
+ORD0380,2025-09-16,CUST119,Consumer,South,Bengaluru,Online,Desk,Furniture,6,9000,0.15,45900.0,35487.42,10412.58,Credit Card
+ORD0381,2025-08-31,CUST045,Corporate,East,Kolkata,Retail,Backpack,Accessories,8,1200,0.05,9120.0,6801.19,2318.81,UPI
+ORD0382,2025-03-25,CUST100,Consumer,East,Kolkata,Distributor,Laptop,Electronics,7,55000,0.0,385000.0,300504.73,84495.27,Credit Card
+ORD0383,2025-01-11,CUST099,Small Business,South,Hyderabad,Retail,Desk,Furniture,7,9000,0.2,50400.0,49357.36,1042.64,Credit Card
+ORD0384,2025-05-10,CUST040,Small Business,South,Bengaluru,Distributor,Monitor,Electronics,1,12000,0.05,11400.0,8571.03,2828.97,Debit Card
+ORD0385,2025-05-10,CUST039,Small Business,West,Ahmedabad,Distributor,Pen Set,Stationery,6,150,0.15,765.0,548.02,216.98,Net Banking
+ORD0386,2025-12-06,CUST108,Corporate,Central,Nagpur,Distributor,Smartphone,Electronics,1,22000,0.2,17600.0,17840.92,-240.92,Cash
+ORD0387,2025-09-04,CUST036,Small Business,Central,Indore,Retail,Desk,Furniture,5,9000,0.0,45000.0,25525.62,19474.38,Debit Card
+ORD0388,2025-05-04,CUST104,Small Business,East,Bhubaneswar,Distributor,Office Chair,Furniture,3,6500,0.2,15600.0,15461.85,138.15,Debit Card
+ORD0389,2025-05-13,CUST052,Corporate,South,Bengaluru,Online,Laptop,Electronics,8,55000,0.1,396000.0,349741.09,46258.91,Cash
+ORD0390,2025-12-18,CUST101,Corporate,Central,Nagpur,Retail,Office Chair,Furniture,6,6500,0.05,37050.0,27079.71,9970.29,Cash
+ORD0391,2025-02-19,CUST095,Corporate,East,Guwahati,Distributor,Headphones,Electronics,3,1800,0.1,4860.0,3656.4,1203.6,Credit Card
+ORD0392,2025-04-25,CUST040,Corporate,East,Bhubaneswar,Retail,Smartphone,Electronics,4,22000,0.1,79200.0,66082.43,13117.57,Debit Card
+ORD0393,2025-08-29,CUST082,Small Business,Central,Nagpur,Distributor,Desk,Furniture,8,9000,0.0,72000.0,40643.48,31356.52,UPI
+ORD0394,2025-09-29,CUST007,Consumer,West,Mumbai,Online,Office Chair,Furniture,2,6500,0.15,11050.0,8197.23,2852.77,Debit Card
+ORD0395,2025-06-11,CUST024,Consumer,West,Pune,Retail,Monitor,Electronics,8,12000,0.05,91200.0,75153.25,16046.75,Credit Card
+ORD0396,2025-05-21,CUST100,Consumer,East,Guwahati,Online,Laptop,Electronics,1,55000,0.15,46750.0,33359.33,13390.67,Net Banking
+ORD0397,2025-07-26,CUST062,Corporate,North,Delhi,Online,Headphones,Electronics,7,1800,0.15,10710.0,8389.54,2320.46,Cash
+ORD0398,2025-09-29,CUST087,Consumer,South,Bengaluru,Distributor,Notebook,Stationery,1,80,0.1,72.0,48.12,23.88,Credit Card
+ORD0399,2025-02-22,CUST076,Corporate,South,Hyderabad,Online,Notebook,Stationery,5,80,0.05,380.0,261.42,118.58,UPI
+ORD0400,2025-11-02,CUST056,Small Business,East,Kolkata,Retail,Desk,Furniture,8,9000,0.2,57600.0,49788.85,7811.15,Net Banking
+ORD0401,2025-01-10,CUST094,Consumer,East,Kolkata,Distributor,Office Chair,Furniture,3,6500,0.15,16575.0,11927.62,4647.38,UPI
+ORD0402,2025-07-07,CUST102,Consumer,Central,Indore,Distributor,Water Bottle,Accessories,3,450,0.0,1350.0,1001.7,348.3,Debit Card
+ORD0403,2025-01-25,CUST084,Consumer,Central,Bhopal,Distributor,Monitor,Electronics,1,12000,0.2,9600.0,8744.78,855.22,UPI
+ORD0404,2025-10-08,CUST090,Consumer,West,Mumbai,Distributor,Backpack,Accessories,7,1200,0.0,8400.0,5193.21,3206.79,UPI
+ORD0405,2025-05-19,CUST090,Consumer,East,Bhubaneswar,Online,Pen Set,Stationery,2,150,0.2,240.0,215.45,24.55,Cash
+ORD0406,2025-02-24,CUST078,Consumer,Central,Indore,Distributor,Smartphone,Electronics,5,22000,0.0,110000.0,75282.85,34717.15,Credit Card
+ORD0407,2025-01-21,CUST117,Consumer,East,Guwahati,Retail,Pen Set,Stationery,5,150,0.05,712.5,523.5,189.0,Debit Card
+ORD0408,2025-02-26,CUST086,Corporate,South,Hyderabad,Online,Laptop,Electronics,1,55000,0.0,55000.0,42653.2,12346.8,Cash
+ORD0409,2025-08-22,CUST038,Corporate,North,Chandigarh,Online,Smartphone,Electronics,5,22000,0.05,104500.0,89863.38,14636.62,UPI
+ORD0410,2025-12-13,CUST095,Consumer,South,Hyderabad,Online,Laptop,Electronics,5,55000,0.1,247500.0,174468.5,73031.5,UPI
+ORD0411,2025-08-13,CUST035,Small Business,South,Hyderabad,Retail,Headphones,Electronics,6,1800,0.1,9720.0,8725.04,994.96,Debit Card
+ORD0412,2025-08-22,CUST050,Small Business,South,Chennai,Retail,Smartphone,Electronics,7,22000,0.15,130900.0,96002.82,34897.18,Credit Card
+ORD0413,2025-02-23,CUST076,Corporate,North,Jaipur,Distributor,Headphones,Electronics,1,1800,0.05,1710.0,1192.19,517.81,Net Banking
+ORD0414,2025-11-10,CUST088,Small Business,South,Hyderabad,Retail,Monitor,Electronics,7,12000,0.1,75600.0,46853.55,28746.45,Net Banking
+ORD0415,2025-02-02,CUST041,Consumer,North,Jaipur,Distributor,Pen Set,Stationery,8,150,0.0,1200.0,744.76,455.24,Cash
+ORD0416,2025-09-23,CUST090,Small Business,Central,Bhopal,Retail,Monitor,Electronics,4,12000,0.1,43200.0,33179.42,10020.58,Credit Card
+ORD0417,2025-10-13,CUST079,Consumer,West,Mumbai,Distributor,Notebook,Stationery,7,80,0.05,532.0,442.88,89.12,Credit Card
+ORD0418,2025-02-08,CUST042,Consumer,Central,Indore,Retail,Backpack,Accessories,8,1200,0.05,9120.0,7227.71,1892.29,UPI
+ORD0419,2025-05-01,CUST057,Small Business,Central,Indore,Online,Office Chair,Furniture,7,6500,0.15,38675.0,25993.43,12681.57,Net Banking
+ORD0420,2025-12-01,CUST052,Corporate,West,Mumbai,Distributor,Notebook,Stationery,2,80,0.15,136.0,88.77,47.23,Cash
+ORD0421,2025-10-15,CUST086,Corporate,North,Chandigarh,Retail,Smartphone,Electronics,5,22000,0.2,88000.0,66643.48,21356.52,UPI
+ORD0422,2025-11-14,CUST092,Small Business,South,Chennai,Distributor,Backpack,Accessories,6,1200,0.2,5760.0,5126.31,633.69,Net Banking
+ORD0423,2025-06-24,CUST082,Corporate,North,Jaipur,Distributor,Smartphone,Electronics,4,22000,0.0,88000.0,56838.1,31161.9,Debit Card
+ORD0424,2025-03-13,CUST096,Small Business,North,Chandigarh,Online,Laptop,Electronics,3,55000,0.15,140250.0,127362.91,12887.09,Debit Card
+ORD0425,2025-07-21,CUST106,Consumer,Central,Nagpur,Retail,Office Chair,Furniture,4,6500,0.0,26000.0,15813.44,10186.56,UPI
+ORD0426,2025-08-23,CUST065,Consumer,West,Pune,Online,Laptop,Electronics,2,55000,0.15,93500.0,80056.16,13443.84,Cash
+ORD0427,2025-09-05,CUST100,Consumer,North,Jaipur,Distributor,Water Bottle,Accessories,7,450,0.2,2520.0,2518.68,1.32,Credit Card
+ORD0428,2025-11-07,CUST065,Corporate,South,Chennai,Distributor,Smartphone,Electronics,7,22000,0.2,123200.0,121402.49,1797.51,Credit Card
+ORD0429,2025-08-20,CUST018,Corporate,East,Guwahati,Distributor,Pen Set,Stationery,6,150,0.1,810.0,690.57,119.43,Cash
+ORD0430,2025-11-20,CUST027,Small Business,East,Guwahati,Retail,Water Bottle,Accessories,6,450,0.2,2160.0,1643.44,516.56,Debit Card
+ORD0431,2025-06-30,CUST075,Small Business,South,Bengaluru,Distributor,Headphones,Electronics,6,1800,0.0,10800.0,7579.61,3220.39,Net Banking
+ORD0432,2025-09-25,CUST049,Consumer,Central,Bhopal,Distributor,Desk,Furniture,7,9000,0.0,63000.0,36461.06,26538.94,UPI
+ORD0433,2025-12-16,CUST108,Consumer,South,Bengaluru,Retail,Desk,Furniture,3,9000,0.1,24300.0,16676.59,7623.41,Credit Card
+ORD0434,2025-02-22,CUST087,Small Business,Central,Nagpur,Online,Laptop,Electronics,6,55000,0.15,280500.0,236395.3,44104.7,Cash
+ORD0435,2025-07-15,CUST101,Small Business,West,Pune,Distributor,Office Chair,Furniture,5,6500,0.0,32500.0,21275.79,11224.21,UPI
+ORD0436,2025-08-15,CUST117,Small Business,North,Jaipur,Distributor,Desk,Furniture,4,9000,0.2,28800.0,27867.44,932.56,Debit Card
+ORD0437,2025-05-31,CUST088,Consumer,Central,Bhopal,Online,Water Bottle,Accessories,4,450,0.05,1710.0,1208.12,501.88,Cash
+ORD0438,2025-05-23,CUST017,Consumer,North,Jaipur,Retail,Pen Set,Stationery,1,150,0.15,127.5,105.04,22.46,UPI
+ORD0439,2025-03-20,CUST077,Consumer,East,Guwahati,Distributor,Backpack,Accessories,3,1200,0.0,3600.0,2882.63,717.37,Debit Card
+ORD0440,2025-12-29,CUST029,Consumer,West,Ahmedabad,Online,Monitor,Electronics,6,12000,0.0,72000.0,45779.18,26220.82,Cash
+ORD0441,2025-06-28,CUST028,Small Business,South,Chennai,Retail,Pen Set,Stationery,7,150,0.0,1050.0,640.21,409.79,Debit Card
+ORD0442,2025-11-29,CUST086,Corporate,East,Bhubaneswar,Online,Office Chair,Furniture,8,6500,0.2,41600.0,28723.6,12876.4,Cash
+ORD0443,2025-07-15,CUST015,Corporate,Central,Indore,Distributor,Office Chair,Furniture,1,6500,0.1,5850.0,5182.46,667.54,Debit Card
+ORD0444,2025-09-18,CUST006,Corporate,North,Jaipur,Online,Water Bottle,Accessories,6,450,0.2,2160.0,1809.81,350.19,Debit Card
+ORD0445,2025-10-03,CUST081,Consumer,Central,Bhopal,Distributor,Smartphone,Electronics,2,22000,0.05,41800.0,30534.49,11265.51,Credit Card
+ORD0446,2025-12-26,CUST095,Corporate,West,Ahmedabad,Online,Smartphone,Electronics,4,22000,0.2,70400.0,69276.42,1123.58,Credit Card
+ORD0447,2025-02-14,CUST023,Corporate,North,Jaipur,Online,Backpack,Accessories,6,1200,0.0,7200.0,4102.39,3097.61,Cash
+ORD0448,2025-08-19,CUST056,Corporate,South,Hyderabad,Retail,Desk,Furniture,7,9000,0.15,53550.0,45370.0,8180.0,UPI
+ORD0449,2025-01-24,CUST010,Corporate,Central,Nagpur,Online,Laptop,Electronics,2,55000,0.2,88000.0,81316.2,6683.8,Debit Card
+ORD0450,2025-08-13,CUST106,Small Business,East,Kolkata,Retail,Monitor,Electronics,2,12000,0.1,21600.0,15671.56,5928.44,Credit Card
+ORD0451,2025-10-07,CUST082,Consumer,Central,Indore,Distributor,Office Chair,Furniture,3,6500,0.15,16575.0,12278.06,4296.94,Debit Card
+ORD0452,2025-01-22,CUST077,Corporate,North,Jaipur,Distributor,Water Bottle,Accessories,3,450,0.0,1350.0,744.33,605.67,UPI
+ORD0453,2025-07-31,CUST109,Small Business,East,Kolkata,Online,Office Chair,Furniture,6,6500,0.05,37050.0,30986.26,6063.74,Credit Card
+ORD0454,2025-02-28,CUST103,Small Business,South,Hyderabad,Distributor,Monitor,Electronics,5,12000,0.05,57000.0,35938.0,21062.0,Net Banking
+ORD0455,2025-05-09,CUST093,Small Business,Central,Indore,Retail,Smartphone,Electronics,5,22000,0.0,110000.0,63416.61,46583.39,Debit Card
+ORD0456,2025-11-14,CUST025,Corporate,South,Chennai,Retail,Office Chair,Furniture,2,6500,0.1,11700.0,7395.03,4304.97,Debit Card
+ORD0457,2025-10-18,CUST041,Corporate,Central,Bhopal,Online,Desk,Furniture,3,9000,0.2,21600.0,17507.16,4092.84,Debit Card
+ORD0458,2025-07-04,CUST094,Corporate,South,Chennai,Retail,Office Chair,Furniture,7,6500,0.1,40950.0,26674.95,14275.05,Net Banking
+ORD0459,2025-02-25,CUST078,Consumer,East,Bhubaneswar,Online,Desk,Furniture,8,9000,0.2,57600.0,43016.97,14583.03,Cash
+ORD0460,2025-01-10,CUST081,Consumer,South,Bengaluru,Distributor,Desk,Furniture,2,9000,0.0,18000.0,14028.99,3971.01,Net Banking
+ORD0461,2025-05-14,CUST070,Corporate,Central,Nagpur,Online,Office Chair,Furniture,1,6500,0.2,5200.0,4528.79,671.21,Debit Card
+ORD0462,2025-08-26,CUST012,Corporate,West,Pune,Distributor,Office Chair,Furniture,5,6500,0.05,30875.0,22272.36,8602.64,UPI
+ORD0463,2025-03-13,CUST023,Small Business,South,Bengaluru,Distributor,Monitor,Electronics,3,12000,0.2,28800.0,24137.26,4662.74,Credit Card
+ORD0464,2025-09-07,CUST034,Corporate,West,Mumbai,Online,Notebook,Stationery,1,80,0.05,76.0,49.01,26.99,Credit Card
+ORD0465,2025-08-21,CUST006,Small Business,Central,Indore,Online,Notebook,Stationery,7,80,0.15,476.0,441.29,34.71,Cash
+ORD0466,2025-12-01,CUST076,Small Business,East,Kolkata,Distributor,Desk,Furniture,3,9000,0.15,22950.0,17609.4,5340.6,Debit Card
+ORD0467,2025-06-26,CUST062,Small Business,West,Mumbai,Distributor,Office Chair,Furniture,7,6500,0.1,40950.0,31006.09,9943.91,Credit Card
+ORD0468,2025-09-21,CUST028,Consumer,West,Mumbai,Online,Headphones,Electronics,4,1800,0.0,7200.0,5210.92,1989.08,Debit Card
+ORD0469,2025-06-19,CUST062,Small Business,Central,Indore,Retail,Smartphone,Electronics,4,22000,0.15,74800.0,65513.27,9286.73,Credit Card
+ORD0470,2025-05-05,CUST074,Small Business,Central,Bhopal,Online,Headphones,Electronics,7,1800,0.0,12600.0,7076.78,5523.22,Cash
+ORD0471,2025-03-27,CUST024,Small Business,North,Chandigarh,Distributor,Monitor,Electronics,3,12000,0.0,36000.0,22310.28,13689.72,Cash
+ORD0472,2025-08-18,CUST061,Corporate,North,Delhi,Online,Desk,Furniture,2,9000,0.05,17100.0,12847.72,4252.28,Net Banking
+ORD0473,2025-12-04,CUST022,Small Business,Central,Nagpur,Retail,Headphones,Electronics,3,1800,0.2,4320.0,3714.75,605.25,Net Banking
+ORD0474,2025-07-13,CUST014,Consumer,Central,Bhopal,Distributor,Monitor,Electronics,2,12000,0.05,22800.0,15697.79,7102.21,Cash
+ORD0475,2025-09-01,CUST077,Consumer,West,Ahmedabad,Distributor,Headphones,Electronics,2,1800,0.05,3420.0,2856.36,563.64,UPI
+ORD0476,2025-10-04,CUST115,Small Business,North,Jaipur,Retail,Backpack,Accessories,3,1200,0.2,2880.0,2784.35,95.65,Cash
+ORD0477,2025-08-08,CUST103,Corporate,West,Pune,Retail,Notebook,Stationery,1,80,0.2,64.0,48.96,15.04,Cash
+ORD0478,2025-05-11,CUST030,Consumer,Central,Indore,Distributor,Smartphone,Electronics,7,22000,0.05,146300.0,104539.53,41760.47,Cash
+ORD0479,2025-12-30,CUST001,Small Business,West,Ahmedabad,Online,Desk,Furniture,4,9000,0.0,36000.0,27028.24,8971.76,Cash
+ORD0480,2025-07-29,CUST020,Corporate,North,Jaipur,Distributor,Pen Set,Stationery,4,150,0.1,540.0,388.69,151.31,Debit Card
+ORD0481,2025-07-07,CUST088,Corporate,East,Kolkata,Retail,Water Bottle,Accessories,7,450,0.2,2520.0,2252.9,267.1,Cash
+ORD0482,2025-10-14,CUST033,Corporate,Central,Nagpur,Retail,Backpack,Accessories,3,1200,0.1,3240.0,2519.37,720.63,Net Banking
+ORD0483,2025-12-25,CUST013,Consumer,South,Bengaluru,Retail,Smartphone,Electronics,4,22000,0.15,74800.0,70954.07,3845.93,Debit Card
+ORD0484,2025-07-19,CUST001,Consumer,Central,Bhopal,Retail,Monitor,Electronics,1,12000,0.05,11400.0,9725.21,1674.79,Cash
+ORD0485,2025-04-24,CUST078,Consumer,West,Ahmedabad,Retail,Smartphone,Electronics,2,22000,0.1,39600.0,28605.52,10994.48,Net Banking
+ORD0486,2025-01-30,CUST105,Consumer,Central,Nagpur,Retail,Water Bottle,Accessories,5,450,0.2,1800.0,1812.02,-12.02,Net Banking
+ORD0487,2025-01-18,CUST066,Small Business,North,Jaipur,Online,Office Chair,Furniture,5,6500,0.05,30875.0,24754.24,6120.76,Cash
+ORD0488,2025-12-02,CUST021,Consumer,South,Chennai,Retail,Laptop,Electronics,6,55000,0.05,313500.0,181525.6,131974.4,Debit Card
+ORD0489,2025-01-08,CUST009,Consumer,West,Ahmedabad,Retail,Pen Set,Stationery,4,150,0.2,480.0,449.38,30.62,Cash
+ORD0490,2025-04-26,CUST025,Corporate,Central,Indore,Distributor,Notebook,Stationery,6,80,0.1,432.0,342.58,89.42,UPI
+ORD0491,2025-02-24,CUST065,Corporate,East,Bhubaneswar,Online,Headphones,Electronics,7,1800,0.2,10080.0,8830.46,1249.54,Cash
+ORD0492,2025-07-13,CUST099,Consumer,East,Bhubaneswar,Retail,Water Bottle,Accessories,5,450,0.15,1912.5,1579.62,332.88,Net Banking
+ORD0493,2025-05-13,CUST082,Consumer,Central,Nagpur,Distributor,Laptop,Electronics,8,55000,0.0,440000.0,250025.45,189974.55,Credit Card
+ORD0494,2025-10-02,CUST107,Corporate,East,Kolkata,Retail,Pen Set,Stationery,6,150,0.2,720.0,497.36,222.64,UPI
+ORD0495,2025-04-02,CUST046,Consumer,West,Ahmedabad,Retail,Notebook,Stationery,2,80,0.2,128.0,108.59,19.41,Credit Card
+ORD0496,2025-05-04,CUST027,Consumer,South,Hyderabad,Online,Backpack,Accessories,4,1200,0.05,4560.0,3771.07,788.93,Cash
+ORD0497,2025-02-10,CUST085,Corporate,East,Guwahati,Online,Headphones,Electronics,2,1800,0.0,3600.0,2636.89,963.11,Cash
+ORD0498,2025-06-11,CUST113,Small Business,North,Chandigarh,Retail,Backpack,Accessories,6,1200,0.2,5760.0,4917.11,842.89,Credit Card
+ORD0499,2025-10-23,CUST068,Corporate,Central,Indore,Distributor,Desk,Furniture,7,9000,0.05,59850.0,36831.46,23018.54,UPI
+ORD0500,2025-08-23,CUST090,Small Business,Central,Indore,Retail,Notebook,Stationery,7,80,0.05,532.0,455.65,76.35,UPI
