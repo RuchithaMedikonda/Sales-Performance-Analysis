@@ -61,8 +61,8 @@ FROM sales
 GROUP BY Product
 ORDER BY Total_Revenue DESC;
 -- =========================================
--- SECTION 6: MONTHLY SALES ANALYSIS
--- Objective: Analyse monthly revenue and profit
+-- MONTHLY SALES ANALYSIS
+-- Analyse monthly revenue and profit
 -- =========================================
 
 SELECT
@@ -76,8 +76,8 @@ GROUP BY
     MONTHNAME(Order_Date)
 ORDER BY Month_Number;
 -- =========================================
--- SECTION 7: CUSTOMER ANALYSIS
--- Objective: Identify top revenue-generating customers
+-- CUSTOMER ANALYSIS
+-- Identify top revenue-generating customers
 -- =========================================
 
 SELECT
@@ -89,8 +89,8 @@ FROM sales
 GROUP BY Customer_ID
 ORDER BY Total_Revenue DESC;
 -- =========================================
--- SECTION 8: DISCOUNT ANALYSIS
--- Objective: Analyse the impact of discounts on profit
+-- DISCOUNT ANALYSIS
+-- Analyse the impact of discounts on profit
 -- =========================================
 
 SELECT
@@ -103,8 +103,8 @@ FROM sales
 GROUP BY Discount
 ORDER BY Discount;
 -- =========================================
--- SECTION 9: LOSS-MAKING ORDERS ANALYSIS
--- Objective: Identify orders with negative profit
+-- LOSS-MAKING ORDERS ANALYSIS
+-- Identify orders with negative profit
 -- =========================================
 
 SELECT
@@ -126,8 +126,8 @@ SELECT
 FROM sales
 WHERE Profit < 0;
 -- =========================================
--- SECTION 10: PROFIT MARGIN ANALYSIS
--- Objective: Calculate overall profit margin
+-- PROFIT MARGIN ANALYSIS
+-- Calculate overall profit margin
 -- =========================================
 
 SELECT
@@ -139,8 +139,8 @@ SELECT
     ) AS Profit_Margin_Percentage
 FROM sales;
 -- =========================================
--- SECTION 11: TOP 5 PRODUCTS ANALYSIS
--- Objective: Find the top 5 products by revenue
+-- TOP 5 PRODUCTS ANALYSIS
+-- Find the top 5 products by revenue
 -- =========================================
 
 SELECT
@@ -153,8 +153,8 @@ GROUP BY Product
 ORDER BY Total_Revenue DESC
 LIMIT 5;
 -- =========================================
--- SECTION 12: SALES CHANNEL ANALYSIS
--- Objective: Compare revenue and profit by sales channel
+-- SALES CHANNEL ANALYSIS
+-- Compare revenue and profit by sales channel
 -- =========================================
 
 SELECT
@@ -167,8 +167,8 @@ FROM sales
 GROUP BY Sales_Channel
 ORDER BY Total_Revenue DESC;
 -- =========================================
--- SECTION 13: CUSTOMER SEGMENT ANALYSIS
--- Objective: Compare business performance by customer segment
+-- CUSTOMER SEGMENT ANALYSIS
+-- Compare business performance by customer segment
 -- =========================================
 
 SELECT
@@ -181,8 +181,8 @@ FROM sales
 GROUP BY Customer_Segment
 ORDER BY Total_Revenue DESC;
 -- =========================================
--- SECTION 14: CITY-WISE SALES ANALYSIS
--- Objective: Compare sales performance across cities
+-- CITY-WISE SALES ANALYSIS
+-- Compare sales performance across cities
 -- =========================================
 
 SELECT
@@ -209,8 +209,8 @@ FROM sales
 GROUP BY Payment_Method
 ORDER BY Total_Revenue DESC;
 -- =========================================
--- SECTION 16: AVERAGE ORDER VALUE ANALYSIS
--- Objective: Calculate average revenue per order
+-- AVERAGE ORDER VALUE ANALYSIS
+-- Calculate average revenue per order
 -- =========================================
 
 SELECT
@@ -222,8 +222,8 @@ SELECT
     ) AS Average_Order_Value
 FROM sales;
 -- =========================================
--- SECTION 17: QUARTER-WISE SALES ANALYSIS
--- Objective: Compare revenue and profit across quarters
+-- QUARTER-WISE SALES ANALYSIS
+-- Compare revenue and profit across quarters
 -- =========================================
 
 
@@ -249,8 +249,8 @@ GROUP BY
 ORDER BY Quarter_Number;
 
 -- =========================================
--- SECTION 18: CATEGORY-WISE SALES ANALYSIS
--- Objective: Compare revenue and profit by category
+-- CATEGORY-WISE SALES ANALYSIS
+-- Compare revenue and profit by category
 -- =========================================
 
 SELECT
@@ -266,8 +266,8 @@ ORDER BY Total_Revenue DESC;
 
 
 -- =========================================
--- SECTION 19: REVENUE CLASSIFICATION
--- Objective: Categorize orders based on revenue
+-- REVENUE CLASSIFICATION
+-- Categorize orders based on revenue
 -- =========================================
 
 SELECT
@@ -300,8 +300,8 @@ GROUP BY Revenue_Category
 ORDER BY Total_Revenue DESC;
 
 -- =========================================
--- SECTION 20: PROFIT CLASSIFICATION
--- Objective: Categorize orders based on profit
+-- PROFIT CLASSIFICATION
+-- Categorize orders based on profit
 -- =========================================
 
 SELECT
@@ -337,8 +337,8 @@ FROM sales
 GROUP BY Profit_Category
 ORDER BY Total_Profit DESC;
 -- =========================================
--- SECTION 21: PRODUCT RANKING ANALYSIS
--- Objective: Rank products based on total revenue
+-- PRODUCT RANKING ANALYSIS
+-- Rank products based on total revenue
 -- =========================================
 
 SELECT
@@ -380,8 +380,8 @@ FROM (
 ) AS Product_Sales;
 
 -- =========================================
--- SECTION 22: CATEGORY-WISE PRODUCT RANKING
--- Objective: Rank products within each category
+-- CATEGORY-WISE PRODUCT RANKING
+-- Rank products within each category
 -- =========================================
 
 SELECT
@@ -460,8 +460,8 @@ GROUP BY YEAR(Order_Date)
 ORDER BY Sales_Year;
 
 -- =========================================
--- SECTION 26: BEST AND WORST PERFORMING PRODUCTS
--- Objective: Rank products based on total revenue
+-- BEST AND WORST PERFORMING PRODUCTS
+-- Rank products based on total revenue
 -- =========================================
 
 SELECT
@@ -498,8 +498,8 @@ ORDER BY Total_Revenue DESC;
 
 
 -- =========================================
--- SECTION 27: REGION-WISE PRODUCT PERFORMANCE
--- Objective: Analyze product sales across regions
+-- REGION-WISE PRODUCT PERFORMANCE
+-- Analyze product sales across regions
 -- =========================================
 
 SELECT
@@ -517,8 +517,8 @@ ORDER BY Region, Total_Revenue DESC;
 
 
 -- =========================================
--- SECTION 28: HIGH-VALUE CUSTOMER ANALYSIS
--- Objective: Identify the top 10 customers by revenue
+-- HIGH-VALUE CUSTOMER ANALYSIS
+-- Identify the top 10 customers by revenue
 -- =========================================
 
 SELECT
@@ -537,8 +537,8 @@ ORDER BY Total_Revenue DESC
 
 LIMIT 10;
 -- =========================================
--- SECTION 29: REPEAT CUSTOMER ANALYSIS
--- Objective: Identify returning customers
+-- REPEAT CUSTOMER ANALYSIS
+-- Identify returning customers
 -- =========================================
 
 SELECT
@@ -556,8 +556,8 @@ HAVING COUNT(Order_ID) > 1
 ORDER BY Total_Orders DESC;
 
 -- =========================================
--- SECTION 30: TOP 5 CITIES BY REVENUE
--- Objective: Identify the strongest sales markets
+-- TOP 5 CITIES BY REVENUE
+-- Identify the strongest sales markets
 -- =========================================
 
 SELECT
@@ -576,8 +576,8 @@ ORDER BY Total_Revenue DESC
 LIMIT 5;
 
 -- =========================================
--- SECTION 31: DATA QUALITY - MISSING VALUES
--- Objective: Check for missing important data
+-- DATA QUALITY - MISSING VALUES
+-- Check for missing important data
 -- =========================================
 
 SELECT
@@ -594,8 +594,8 @@ SELECT
 FROM sales;
 
 -- =========================================
--- SECTION 32: DATA QUALITY - DUPLICATE ORDERS
--- Objective: Identify duplicate Order_ID values
+-- DATA QUALITY - DUPLICATE ORDERS
+-- Identify duplicate Order_ID values
 -- =========================================
 
 SELECT
@@ -610,8 +610,8 @@ HAVING COUNT(*) > 1;
 
 
 -- =========================================
--- SECTION 33: FINAL BUSINESS PERFORMANCE SUMMARY
--- Objective: Calculate overall business KPIs
+-- FINAL BUSINESS PERFORMANCE SUMMARY
+-- Calculate overall business KPIs
 -- =========================================
 
 SELECT
